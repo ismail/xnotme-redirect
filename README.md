@@ -63,3 +63,7 @@ X. Different people run those instances, so some might be slow or unavailable.
 
 Both `rules.json` and `redirect.js` list the pages that stay on X. If you change
 one list, change the other.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
