@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- "X? Not me." An X, hands up, in a fake nose and glasses. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffdc5c"/>
+      <stop offset="1" stop-color="#ffb21f"/>
+    </linearGradient>
+    <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="0" y1="16" x2="0" y2="112">
+      <stop offset="0" stop-color="#4b8dff"/>
+      <stop offset="1" stop-color="#1c46d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#tile)"/>
+  <path d="M27 25 101 105M101 25 27 105" fill="none" stroke="url(#body)" stroke-width="25" stroke-linecap="round"/>
+  <!-- Eyebrows -->
+  <path d="M32 34Q43 26 56 33M72 27Q84 15 97 27" fill="none" stroke="#1b1f33" stroke-width="7" stroke-linecap="round"/>
+  <!-- Glasses, with the eyes glancing sideways -->
+  <g fill="#fff" stroke="#1b1f33" stroke-width="6">
+    <circle cx="44" cy="54" r="16"/>
+    <circle cx="84" cy="54" r="16"/>
+  </g>
+  <path d="M59 50Q64 45 69 50" fill="none" stroke="#1b1f33" stroke-width="6"/>
+  <circle cx="51" cy="55" r="6" fill="#1b1f33"/>
+  <circle cx="91" cy="55" r="6" fill="#1b1f33"/>
+  <!-- Moustache, then the nose over it -->
+  <path d="M64 80C56 74 42 76 34 90C44 96 58 95 64 88C70 95 84 96 94 90C86 76 72 74 64 80Z" fill="#1b1f33"/>
+  <path d="M64 52C58 62 53 68 53 74A11 9 0 0 0 75 74C75 68 70 62 64 52Z" fill="#ff9f7a"/>
+</svg>

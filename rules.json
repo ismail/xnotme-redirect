@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "transform": { "scheme": "https", "host": "xnotme.com" }
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://((www|mobile)\\.)?(x|twitter)\\.com/",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 2,
+    "action": { "type": "allow" },
+    "condition": {
+      "regexFilter": "^https?://((www|mobile)\\.)?(x|twitter)\\.com/(login|logout|account|settings|oauth|i/oauth2|i/flow|i/jf/onboarding)([/?#]|$)",
+      "resourceTypes": ["main_frame"]
+    }
+  }
+]

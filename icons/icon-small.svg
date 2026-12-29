@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- Simplified icon.svg for 16 px, drawn on the pixel grid. -->
+  <rect width="16" height="16" rx="3.5" fill="#ffc83a"/>
+  <path d="M3 2.6 13 13.4M13 2.6 3 13.4" fill="none" stroke="#2a62f0" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M2 3h5v1h2V3h5v5H9V5H7v3H2z" fill="#1b1f33"/>
+  <path d="M3 4h3v3H3zM10 4h3v3h-3z" fill="#fff"/>
+  <path d="M5 5h1v2H5zM12 5h1v2h-1z" fill="#1b1f33"/>
+  <path d="M7 6h2v4H7z" fill="#ff9f7a"/>
+  <path d="M5 10h6v1h1v1H9v-1H7v1H4v-1h1z" fill="#1b1f33"/>
+</svg>

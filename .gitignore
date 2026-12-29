@@ -1,0 +1,2 @@
+# Chrome writes its compiled rules here when it loads the extension.
+_metadata/
