@@ -1,2 +1,5 @@
 # Chrome writes its compiled rules here when it loads the extension.
 _metadata/
+
+# Generated Safari Xcode project and app builds.
+build/
